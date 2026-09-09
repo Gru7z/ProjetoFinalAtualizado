@@ -297,3 +297,4 @@ C:\Users\Usuario\Desktop\projetinh0o\Desapeguei\obj\Debug\net10.0\refint\desa.dl
 C:\Users\Usuario\Desktop\projetinh0o\Desapeguei\obj\Debug\net10.0\desa.pdb
 C:\Users\Usuario\Desktop\projetinh0o\Desapeguei\obj\Debug\net10.0\desa.genruntimeconfig.cache
 C:\Users\Usuario\Desktop\projetinh0o\Desapeguei\obj\Debug\net10.0\ref\desa.dll
+C:\Users\Usuario\Desktop\projetinh0o\Desapeguei\obj\Debug\net10.0\desa.sourcelink.json

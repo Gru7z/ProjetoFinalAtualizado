@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="../DesapegueiUnitTest/DesapegueiUnitTest.csproj" Id="088cc4ee-fb0f-4f62-8916-30c55abfb16c" />
   <Project Path="desa.csproj" />
 </Solution>

@@ -1,39 +1,28 @@
-using Desapeguei.Data;
 using Desapeguei.Models;
+using Desapeguei.Services;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
 
 namespace Desapeguei.Controllers
 {
-    // API usada pela página "Quero Vender" para o usuário cadastrar um produto,
-    // e pela página inicial para listar os produtos já cadastrados.
     [ApiController]
     [Route("api/produtos")]
     public class ProdutosApiController : ControllerBase
     {
-        private readonly ApplicationDbContext _context;
-        private readonly IWebHostEnvironment _ambiente;
+        private readonly ProdutoService _service;
 
-        public ProdutosApiController(ApplicationDbContext context, IWebHostEnvironment ambiente)
+        public ProdutosApiController(ProdutoService service)
         {
-            _context = context;
-            _ambiente = ambiente;
+            _service = service;
         }
 
         // GET /api/produtos
         // GET /api/produtos?categoria=Moveis
         [HttpGet]
-        public async Task<ActionResult<List<Produto>>> GetAll([FromQuery] string? categoria)
+        public async Task<ActionResult<List<Produto>>> GetAll(
+            [FromQuery] string? categoria)
         {
-            var query = _context.Produtos.Where(p => p.Disponivel);
-
-            if (!string.IsNullOrWhiteSpace(categoria))
-                query = query.Where(p => p.Categoria.ToLower() == categoria.ToLower());
-
-            var produtos = await query
-                .OrderByDescending(p => p.DataCriacao)
-                .ToListAsync();
+            var produtos = await _service.GetAllAsync(categoria);
 
             return Ok(produtos);
         }
@@ -42,81 +31,112 @@ namespace Desapeguei.Controllers
         [HttpGet("{id}")]
         public async Task<ActionResult<Produto>> GetById(int id)
         {
-            var produto = await _context.Produtos.FindAsync(id);
+            var produto = await _service.GetByIdAsync(id);
+
             if (produto == null)
-                return NotFound(new { mensagem = $"Produto com Id '{id}' não foi encontrado." });
+            {
+                return NotFound(new
+                {
+                    mensagem =
+                        $"Produto com Id '{id}' não foi encontrado."
+                });
+            }
 
             return Ok(produto);
         }
 
         // POST /api/produtos
-        // Recebe multipart/form-data: titulo, descricao, categoria, preco, imagem (arquivo, opcional)
         [HttpPost]
         [Authorize]
-        public async Task<ActionResult<Produto>> Create([FromForm] ProdutoInput input)
+        public async Task<ActionResult<Produto>> Create(
+            [FromForm] ProdutoInput input)
         {
-            if (!ModelState.IsValid)
-                return BadRequest(ModelState);
-
-            var produto = new Produto
+            try
             {
-                Titulo = input.Titulo,
-                Descricao = input.Descricao,
-                Categoria = input.Categoria,
-                Preco = input.Preco,
-                CriadoPor = User.Identity?.Name,
-                DataCriacao = DateTime.UtcNow,
-                Disponivel = true
-            };
+                var usuario = User.Identity?.Name;
 
-            // Salva a imagem enviada (se houver) em wwwroot/img/produtos
-            if (input.Imagem != null && input.Imagem.Length > 0)
+                var produto = await _service.CreateAsync(
+                    input,
+                    usuario);
+
+                return CreatedAtAction(
+                    nameof(GetById),
+                    new { id = produto.Id },
+                    produto);
+            }
+            catch (ArgumentException ex)
             {
-                var pastaDestino = Path.Combine(_ambiente.WebRootPath, "img", "produtos");
-                Directory.CreateDirectory(pastaDestino);
-
-                var extensao = Path.GetExtension(input.Imagem.FileName);
-                var nomeArquivo = $"{Guid.NewGuid()}{extensao}";
-                var caminhoCompleto = Path.Combine(pastaDestino, nomeArquivo);
-
-                using (var stream = new FileStream(caminhoCompleto, FileMode.Create))
+                return BadRequest(new
                 {
-                    await input.Imagem.CopyToAsync(stream);
+                    mensagem = ex.Message
+                });
+            }
+        }
+
+        // PUT /api/produtos/{id}
+        [HttpPut("{id}")]
+        [Authorize]
+        public async Task<ActionResult<Produto>> Update(
+            int id,
+            [FromForm] ProdutoInput input)
+        {
+            try
+            {
+                var produto = await _service.UpdateAsync(
+                    id,
+                    input);
+
+                if (produto == null)
+                {
+                    return NotFound(new
+                    {
+                        mensagem =
+                            $"Produto com Id '{id}' não foi encontrado."
+                    });
                 }
 
-                produto.ImagemUrl = $"/img/produtos/{nomeArquivo}";
+                return Ok(produto);
             }
-
-            _context.Produtos.Add(produto);
-            await _context.SaveChangesAsync();
-
-            return CreatedAtAction(nameof(GetById), new { id = produto.Id }, produto);
+            catch (ArgumentException ex)
+            {
+                return BadRequest(new
+                {
+                    mensagem = ex.Message
+                });
+            }
         }
 
         // DELETE /api/produtos/{id}
-        // Apenas o administrador pode apagar produtos por aqui.
+        // Apenas o administrador pode apagar produtos.
         [HttpDelete("{id}")]
         [Authorize(Roles = "Admin")]
         public async Task<IActionResult> Delete(int id)
         {
-            var produto = await _context.Produtos.FindAsync(id);
-            if (produto == null)
-                return NotFound(new { mensagem = $"Produto com Id '{id}' não foi encontrado." });
+            var removido = await _service.DeleteAsync(id);
 
-            _context.Produtos.Remove(produto);
-            await _context.SaveChangesAsync();
+            if (!removido)
+            {
+                return NotFound(new
+                {
+                    mensagem =
+                        $"Produto com Id '{id}' não foi encontrado."
+                });
+            }
 
             return NoContent();
         }
     }
 
-    // Modelo de entrada do formulário (multipart/form-data) usado no POST /api/produtos
     public class ProdutoInput
     {
         public string Titulo { get; set; } = string.Empty;
+
         public string Descricao { get; set; } = string.Empty;
+
         public string Categoria { get; set; } = string.Empty;
+
         public decimal Preco { get; set; }
+
         public IFormFile? Imagem { get; set; }
     }
 }

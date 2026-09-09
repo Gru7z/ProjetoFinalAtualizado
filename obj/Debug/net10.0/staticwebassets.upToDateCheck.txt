@@ -15,6 +15,8 @@ wwwroot\img\produto3.jpg
 wwwroot\img\produto4.jpg
 wwwroot\img\produto5.jpg
 wwwroot\img\produto6.jpg
+wwwroot\img\produtos\45bf76ce-3503-4cb0-9a4d-248a5d856213.gif
+wwwroot\img\produtos\4643622c-8ecf-477a-bab1-155c91a41482.avif
 wwwroot\img\produtos\7bb8deb7-a386-462a-b4cd-4685e50f5278.jpg
 wwwroot\js\home.js
 wwwroot\js\pagamento.js

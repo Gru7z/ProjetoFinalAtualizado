@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("desa")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9aff0ac8689829df8ee79da657eceef4867a7c8c")]
 [assembly: System.Reflection.AssemblyProductAttribute("desa")]
 [assembly: System.Reflection.AssemblyTitleAttribute("desa")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

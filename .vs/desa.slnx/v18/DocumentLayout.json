@@ -3,6 +3,37 @@
   "WorkspaceRootPath": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|c:\\users\\usuario\\desktop\\projetinh0o\\desapeguei\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|solutionrelative:repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|c:\\users\\usuario\\desktop\\projetinh0o\\desapeguei\\controllers\\produtosapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|solutionrelative:controllers\\produtosapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{088CC4EE-FB0F-4F62-8916-30C55ABFB16C}|..\\DesapegueiUnitTest\\DesapegueiUnitTest.csproj|c:\\users\\usuario\\desktop\\projetinh0o\\desapegueiunittest\\produtotest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|c:\\users\\usuario\\desktop\\projetinh0o\\desapeguei\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|solutionrelative:models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|c:\\users\\usuario\\desktop\\projetinh0o\\desapeguei\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|c:\\users\\usuario\\desktop\\projetinh0o\\desapeguei\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|c:\\users\\usuario\\desktop\\projetinh0o\\desapeguei\\services\\produtosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|solutionrelative:services\\produtosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|c:\\users\\usuario\\desktop\\projetinh0o\\desapeguei\\desa.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|solutionrelative:desa.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|c:\\users\\usuario\\desktop\\projetinh0o\\desapeguei\\data\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9C40D466-5F61-22ED-35F7-9B7C44A7CB19}|desa.csproj|solutionrelative:data\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -14,11 +45,111 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Models\\Produto.cs",
+              "RelativeDocumentMoniker": "Models\\Produto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Models\\Produto.cs",
+              "RelativeToolTip": "Models\\Produto.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T19:15:07.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProdutoTest.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\DesapegueiUnitTest\\ProdutoTest.cs",
+              "RelativeDocumentMoniker": "..\\DesapegueiUnitTest\\ProdutoTest.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\DesapegueiUnitTest\\ProdutoTest.cs",
+              "RelativeToolTip": "..\\DesapegueiUnitTest\\ProdutoTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T19:12:28.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T19:04:32.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-09T19:00:34.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProdutosApiController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Controllers\\ProdutosApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProdutosApiController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Controllers\\ProdutosApiController.cs",
+              "RelativeToolTip": "Controllers\\ProdutosApiController.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAYwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T18:34:41.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Repositories\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Repositories\\ProdutoRepository.cs",
+              "RelativeToolTip": "Repositories\\ProdutoRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T18:06:36.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "desa.csproj",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\desa.csproj",
+              "RelativeDocumentMoniker": "desa.csproj",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\desa.csproj",
+              "RelativeToolTip": "desa.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-09T18:04:43.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProdutosService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Services\\ProdutosService.cs",
+              "RelativeDocumentMoniker": "Services\\ProdutosService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Services\\ProdutosService.cs",
+              "RelativeToolTip": "Services\\ProdutosService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwGEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T17:53:48.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Admin.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\projetinh0o\\Desapeguei\\Data\\Admin.cs",
               "RelativeDocumentMoniker": "Data\\Admin.cs",
@@ -26,8 +157,7 @@
               "RelativeToolTip": "Data\\Admin.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-27T21:07:26.006Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-27T21:07:26.006Z"
             }
           ]
         }
